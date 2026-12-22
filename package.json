@@ -1,0 +1,12 @@
+{
+  "dependencies": {
+    "esbuild": "0.25.12",
+    "gpt-tokenizer": "4.1.2"
+  },
+  "name": "compact-script",
+  "version": "3.0.0",
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node smoke.cjs && node verify.cjs"
+  }
+}

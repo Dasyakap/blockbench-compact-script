@@ -1,0 +1,9 @@
+g stand 8,0,8
+  :base 2 0 2 14 1 14 uv=0,0,2,2
+  :stem 7 1 7 9 5 9
+  g wheel 8,5,8
+    :hub 6 5 6 10 6 10
+    :blade 5 5 7.5 11 6 8.5 ring=8,5 uv=2,0,4,2
+a spin 2 loop
+  wheel roty 0:0 1:180 2:360
+  wheel posy 0:0 1:1 2:0

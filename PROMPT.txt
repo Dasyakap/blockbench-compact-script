@@ -1,0 +1,1 @@
+Compact 3. :name x y z X Y Z corners. Same name edits. *5x2 repeats 5 total step 2 X, mx=8 mirrors, ring=8,6 around Y radius 6. g name 0,0,0 then indent two spaces. a spin 1 loop then indent name roty 0:0 1:360. name~Edigits = six equal fields /10^E. /digits or uv=~digits = four UV fields. !1 palette indexed @0 up. Reply only changed lines with spaced coordinates.
